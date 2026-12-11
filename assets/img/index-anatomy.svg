@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="700" viewBox="0 0 1600 700" role="img">
+<rect width="1600" height="700" fill="#D8D2C5"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#E09F3E" text-anchor="start" font-weight="600">FIG 03.1 — BROADCAST INDEX BAR · ANATOMY — BROADCAST INDEX BAR · ANATOMY</text>
+<line x1="64" y1="72" x2="1536" y2="72" stroke="#E09F3E" stroke-width="2"/>
+<path d="M64,340 L64,300 A736,180 0 0,1 1536,300 L1536,340" fill="none" stroke="#2C221E" stroke-width="3"/>
+<rect x="64" y="300" width="1472" height="10" fill="#E09F3E"/>
+<text x="64" y="390" font-family="'Archivo', 'Helvetica Neue', Arial, sans-serif" font-size="34" letter-spacing="3" fill="#2C221E" text-anchor="start" font-weight="700">LIMESTONE.</text>
+<text x="64" y="160" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#2C221E" text-anchor="start" font-weight="400">2 PT  ·  TICK-MARKS FRAME THE TELEMETRY, NEVER THE WORDMARK</text>
+<text x="64" y="480" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#2C221E" text-anchor="start" font-weight="400">RULE — ONE BAR PER BROADCAST. TWO BARS IS A PATTERN, NOT A SYSTEM.</text>
+<text x="64" y="520" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#2C221E" text-anchor="start" font-weight="400">CLEAR FIELD — 1 INDEX-HEIGHT ABOVE AND BELOW</text>
+</svg>

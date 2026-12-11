@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="700" viewBox="0 0 1600 700" role="img">
+<rect width="1600" height="700" fill="#D8D2C5"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#E09F3E" text-anchor="start" font-weight="600">FIG 09.1 — CO-BRAND LOCKUP — CO-BRAND LOCKUP</text>
+<line x1="64" y1="72" x2="1536" y2="72" stroke="#E09F3E" stroke-width="2"/>
+<path d="M64,530 L64,144 A362.0,362.0 0 0,1 788,144 L788,530 Z" fill="#D8D2C5" stroke="#2C221E" stroke-width="2"/>
+<path d="M144,390 L144,320 A70,70 0 0,1 284,320 L284,390 Z" fill="none" stroke="#2C221E" stroke-width="3"/>
+<path d="M175.5,390 L175.5,320 A38.5,38.5 0 0,1 252.5,320 L252.5,390 Z" fill="none" stroke="#E09F3E" stroke-width="2"/>
+<rect x="200" y="224" width="28" height="14" fill="#E09F3E"/>
+<text x="324" y="320" font-family="'Archivo', 'Helvetica Neue', Arial, sans-serif" font-size="56" letter-spacing="-1" fill="#2C221E" text-anchor="start" font-weight="800">KARST</text>
+<text x="324" y="370" font-family="'Archivo', 'Helvetica Neue', Arial, sans-serif" font-size="24" letter-spacing="2" fill="#2C221E" text-anchor="start" font-weight="400">× PARTNER</text>
+<text x="104" y="180" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#2C221E" text-anchor="start" font-weight="600">CORRECT — HORIZONTAL</text>
+<text x="104" y="490" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#2C221E" text-anchor="start" font-weight="400">1 PT · 1 PORTAL-HEIGHT</text>
+<path d="M812,530 L812,144 A362.0,362.0 0 0,1 1536,144 L1536,530 Z" fill="#D8D2C5" stroke="#2C221E" stroke-width="2"/>
+<path d="M892,390 L892,320 A70,70 0 0,1 1032,320 L1032,390 Z" fill="none" stroke="#2C221E" stroke-width="3"/>
+<path d="M923.5,390 L923.5,320 A38.5,38.5 0 0,1 1000.5,320 L1000.5,390 Z" fill="none" stroke="#E09F3E" stroke-width="2"/>
+<rect x="948" y="224" width="28" height="14" fill="#E09F3E"/>
+<text x="1072" y="320" font-family="'Archivo', 'Helvetica Neue', Arial, sans-serif" font-size="56" letter-spacing="-1" fill="#2C221E" text-anchor="start" font-weight="800">KARST</text>
+<text x="1072" y="370" font-family="'Archivo', 'Helvetica Neue', Arial, sans-serif" font-size="24" letter-spacing="2" fill="#2C221E" text-anchor="start" font-weight="400">× PARTNER</text>
+<text x="852" y="180" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#2C221E" text-anchor="start" font-weight="600">WRONG — STACKED / RE-SIZED</text>
+<text x="852" y="490" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#2C221E" text-anchor="start" font-weight="400">1 PT · 1 PORTAL-HEIGHT</text>
+<line x1="842" y1="140" x2="1506" y2="500" stroke="#B3402E" stroke-width="5"/>
+<line x1="1506" y1="140" x2="842" y2="500" stroke="#B3402E" stroke-width="5"/>
+</svg>

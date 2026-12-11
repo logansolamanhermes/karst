@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="700" viewBox="0 0 1600 700" role="img">
+<rect width="1600" height="700" fill="#D8D2C5"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#E09F3E" text-anchor="start" font-weight="600">FIG 02.3 — LOCKUP MISUSE · SIX VIOLATIONS — LOCKUP MISUSE · SIX VIOLATIONS</text>
+<line x1="64" y1="72" x2="1536" y2="72" stroke="#E09F3E" stroke-width="2"/>
+<path d="M64,270 L64,144 A350.0,350.0 0 0,1 764,144 L764,270 Z" fill="#D8D2C5" stroke="#2C221E" stroke-width="2"/>
+<path d="M250,216 L250,182 A34,34 0 0,1 318,182 L318,216 Z" fill="none" stroke="#2C221E" stroke-width="3"/>
+<path d="M265.3,216 L265.3,182 A18.700000000000003,18.700000000000003 0 0,1 302.7,182 L302.7,216 Z" fill="none" stroke="#E09F3E" stroke-width="2"/>
+<rect x="270" y="122" width="28" height="14" fill="#E09F3E"/>
+<text x="344" y="194" font-family="'Archivo', 'Helvetica Neue', Arial, sans-serif" font-size="30" letter-spacing="-1" fill="#2C221E" text-anchor="start" font-weight="800">KARST</text>
+<line x1="82" y1="128" x2="746" y2="252" stroke="#B3402E" stroke-width="5"/>
+<line x1="746" y1="128" x2="82" y2="252" stroke="#B3402E" stroke-width="5"/>
+<text x="84" y="254" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#2C221E" text-anchor="start" font-weight="600">1 · TILT (8°)</text>
+<path d="M800,290 L800,164 A368.0,368.0 0 0,1 1536,164 L1536,290 Z" fill="#D8D2C5" stroke="#2C221E" stroke-width="2"/>
+<path d="M1004,236 L1004,202 A34,34 0 0,1 1072,202 L1072,236 Z" fill="none" stroke="#2C221E" stroke-width="3"/>
+<path d="M1019.3,236 L1019.3,202 A18.700000000000003,18.700000000000003 0 0,1 1056.7,202 L1056.7,236 Z" fill="none" stroke="#E09F3E" stroke-width="2"/>
+<rect x="1024" y="142" width="28" height="14" fill="#E09F3E"/>
+<text x="1098" y="214" font-family="'Archivo', 'Helvetica Neue', Arial, sans-serif" font-size="30" letter-spacing="-1" fill="#2C221E" text-anchor="start" font-weight="800">KARST</text>
+<line x1="818" y1="148" x2="1518" y2="272" stroke="#B3402E" stroke-width="5"/>
+<line x1="1518" y1="148" x2="818" y2="272" stroke="#B3402E" stroke-width="5"/>
+<text x="820" y="274" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#2C221E" text-anchor="start" font-weight="600">2 · STRETCH</text>
+<path d="M64,460 L64,334 A368.0,368.0 0 0,1 800,334 L800,460 Z" fill="#D8D2C5" stroke="#2C221E" stroke-width="2"/>
+<path d="M268,406 L268,372 A34,34 0 0,1 336,372 L336,406 Z" fill="none" stroke="#2C221E" stroke-width="3"/>
+<path d="M283.3,406 L283.3,372 A18.700000000000003,18.700000000000003 0 0,1 320.7,372 L320.7,406 Z" fill="none" stroke="#E09F3E" stroke-width="2"/>
+<rect x="288" y="312" width="28" height="14" fill="#E09F3E"/>
+<text x="362" y="384" font-family="'Archivo', 'Helvetica Neue', Arial, sans-serif" font-size="30" letter-spacing="-1" fill="#2C221E" text-anchor="start" font-weight="800">KARST</text>
+<line x1="82" y1="318" x2="782" y2="442" stroke="#B3402E" stroke-width="5"/>
+<line x1="782" y1="318" x2="82" y2="442" stroke="#B3402E" stroke-width="5"/>
+<text x="84" y="444" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#2C221E" text-anchor="start" font-weight="600">3 · RECOLOUR</text>
+<path d="M836,440 L836,314 A350.0,350.0 0 0,1 1536,314 L1536,440 Z" fill="#D8D2C5" stroke="#2C221E" stroke-width="2"/>
+<path d="M1022,386 L1022,352 A34,34 0 0,1 1090,352 L1090,386 Z" fill="none" stroke="#2C221E" stroke-width="3"/>
+<path d="M1037.3,386 L1037.3,352 A18.700000000000003,18.700000000000003 0 0,1 1074.7,352 L1074.7,386 Z" fill="none" stroke="#E09F3E" stroke-width="2"/>
+<rect x="1042" y="292" width="28" height="14" fill="#E09F3E"/>
+<text x="1116" y="364" font-family="'Archivo', 'Helvetica Neue', Arial, sans-serif" font-size="30" letter-spacing="-1" fill="#2C221E" text-anchor="start" font-weight="800">KARST</text>
+<line x1="854" y1="298" x2="1518" y2="422" stroke="#B3402E" stroke-width="5"/>
+<line x1="1518" y1="298" x2="854" y2="422" stroke="#B3402E" stroke-width="5"/>
+<text x="856" y="424" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#2C221E" text-anchor="start" font-weight="600">4 · DROP SHADOW</text>
+<path d="M64,650 L64,524 A350.0,350.0 0 0,1 764,524 L764,650 Z" fill="#D8D2C5" stroke="#2C221E" stroke-width="2"/>
+<path d="M250,596 L250,562 A34,34 0 0,1 318,562 L318,596 Z" fill="none" stroke="#2C221E" stroke-width="3"/>
+<path d="M265.3,596 L265.3,562 A18.700000000000003,18.700000000000003 0 0,1 302.7,562 L302.7,596 Z" fill="none" stroke="#E09F3E" stroke-width="2"/>
+<rect x="270" y="502" width="28" height="14" fill="#E09F3E"/>
+<text x="344" y="574" font-family="'Archivo', 'Helvetica Neue', Arial, sans-serif" font-size="30" letter-spacing="-1" fill="#2C221E" text-anchor="start" font-weight="800">KARST</text>
+<line x1="82" y1="508" x2="746" y2="632" stroke="#B3402E" stroke-width="5"/>
+<line x1="746" y1="508" x2="82" y2="632" stroke="#B3402E" stroke-width="5"/>
+<text x="84" y="634" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#2C221E" text-anchor="start" font-weight="600">5 · CROP PORTAL</text>
+<path d="M800,670 L800,544 A368.0,368.0 0 0,1 1536,544 L1536,670 Z" fill="#D8D2C5" stroke="#2C221E" stroke-width="2"/>
+<path d="M1004,616 L1004,582 A34,34 0 0,1 1072,582 L1072,616 Z" fill="none" stroke="#2C221E" stroke-width="3"/>
+<path d="M1019.3,616 L1019.3,582 A18.700000000000003,18.700000000000003 0 0,1 1056.7,582 L1056.7,616 Z" fill="none" stroke="#E09F3E" stroke-width="2"/>
+<rect x="1024" y="522" width="28" height="14" fill="#E09F3E"/>
+<text x="1098" y="594" font-family="'Archivo', 'Helvetica Neue', Arial, sans-serif" font-size="30" letter-spacing="-1" fill="#2C221E" text-anchor="start" font-weight="800">KARST</text>
+<line x1="818" y1="528" x2="1518" y2="652" stroke="#B3402E" stroke-width="5"/>
+<line x1="1518" y1="528" x2="818" y2="652" stroke="#B3402E" stroke-width="5"/>
+<text x="820" y="654" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#2C221E" text-anchor="start" font-weight="600">6 · ADD EFFECTS</text>
+</svg>

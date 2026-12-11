@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="700" viewBox="0 0 1600 700" role="img">
+<rect width="1600" height="700" fill="#D8D2C5"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#E09F3E" text-anchor="start" font-weight="600">FIG 07.1 — INDEX GLIDE · STORYBOARD — INDEX GLIDE · STORYBOARD</text>
+<line x1="64" y1="72" x2="1536" y2="72" stroke="#E09F3E" stroke-width="2"/>
+<text x="64" y="110" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#2C221E" text-anchor="start" font-weight="400">CUBIC-BEZIER(.22, .61, .36, 1) — FRICTION, NOT SPRING</text>
+<text x="64" y="138" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#2C221E" text-anchor="start" font-weight="400">MIN VELOCITY 4% · NEVER 0</text>
+<path d="M64,570 L64,204 A174.0,174.0 0 0,1 412,204 L412,570 Z" fill="#D8D2C5" stroke="#2C221E" stroke-width="2"/>
+<rect x="88" y="356" width="300" height="28" fill="#2C221E"/>
+<rect x="88" y="356" width="10" height="28" fill="#E09F3E"/>
+<text x="88" y="546" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#2C221E" text-anchor="start" font-weight="600">FRAME 1</text>
+<text x="388" y="214" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#E09F3E" text-anchor="end" font-weight="400">25%</text>
+<path d="M436,570 L436,204 A174.0,174.0 0 0,1 784,204 L784,570 Z" fill="#D8D2C5" stroke="#2C221E" stroke-width="2"/>
+<rect x="460" y="356" width="300" height="28" fill="#2C221E"/>
+<rect x="560" y="356" width="10" height="28" fill="#E09F3E"/>
+<text x="460" y="546" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#2C221E" text-anchor="start" font-weight="600">FRAME 2</text>
+<text x="760" y="214" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#E09F3E" text-anchor="end" font-weight="400">50%</text>
+<path d="M808,570 L808,204 A174.0,174.0 0 0,1 1156,204 L1156,570 Z" fill="#D8D2C5" stroke="#2C221E" stroke-width="2"/>
+<rect x="832" y="356" width="300" height="28" fill="#2C221E"/>
+<rect x="1032" y="356" width="10" height="28" fill="#E09F3E"/>
+<text x="832" y="546" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#2C221E" text-anchor="start" font-weight="600">FRAME 3</text>
+<text x="1132" y="214" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#E09F3E" text-anchor="end" font-weight="400">75%</text>
+<path d="M1180,570 L1180,204 A174.0,174.0 0 0,1 1528,204 L1528,570 Z" fill="#D8D2C5" stroke="#2C221E" stroke-width="2"/>
+<rect x="1204" y="356" width="300" height="28" fill="#2C221E"/>
+<rect x="1504" y="356" width="10" height="28" fill="#E09F3E"/>
+<text x="1204" y="546" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#2C221E" text-anchor="start" font-weight="600">FRAME 4</text>
+<text x="1504" y="214" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#E09F3E" text-anchor="end" font-weight="400">100%</text>
+</svg>
